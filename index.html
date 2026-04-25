@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Prediction App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Weather Prediction App</h1>
+    <p class="subtitle">Search any city to view current weather, 7-day forecast, and a simple prediction.</p>
+
+    <section class="search-card">
+      <label for="cityInput">City</label>
+      <div class="search-row">
+        <input id="cityInput" type="text" placeholder="e.g., Kolkata" />
+        <button id="searchBtn" type="button">Search</button>
+      </div>
+      <p id="statusText" class="status"></p>
+    </section>
+
+    <section id="currentWeather" class="card hidden">
+      <h2>Current Weather</h2>
+      <div class="current-grid">
+        <p><strong>Location:</strong> <span id="locationName"></span></p>
+        <p><strong>Temperature:</strong> <span id="currentTemp"></span></p>
+        <p><strong>Wind:</strong> <span id="currentWind"></span></p>
+        <p><strong>Condition:</strong> <span id="currentCondition"></span></p>
+      </div>
+    </section>
+
+    <section id="predictionCard" class="card hidden">
+      <h2>Prediction</h2>
+      <p id="predictionText"></p>
+    </section>
+
+    <section id="forecastCard" class="card hidden">
+      <h2>7-Day Forecast</h2>
+      <div id="forecastGrid" class="forecast-grid"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
